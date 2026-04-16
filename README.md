@@ -1,4 +1,4 @@
-# Create a Superhero Name Generator with TensorFlow
+# Character-Level Superhero Name Generation with TensorFlow
 
 ## Overview
 
