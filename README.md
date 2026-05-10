@@ -2,9 +2,9 @@
 
 ## Overview
 
-This project builds a character-level neural text generator that learns naming patterns from a corpus of superhero, supervillain, and other fictional character names, then produces new names one character at a time. The implementation is centered on a Jupyter notebook and follows a guided TensorFlow workflow that covers data ingestion, tokenizer construction, supervised sequence preparation, model training, and autoregressive text generation.
+This project builds a character-level neural text generator that learns naming patterns from a corpus of superhero, supervillain, and other fictional character names, then produces new names one character at a time. The implementation is centered on a Jupyter notebook and follows a TensorFlow workflow that covers data ingestion, tokenizer construction, supervised sequence preparation, model training, and autoregressive text generation.
 
-The project is aligned with two core learning objectives from the guided exercise:
+The implementation focuses on two core technical themes:
 
 - Natural language generation with TensorFlow
 - Creating a tokenizer with TensorFlow
@@ -62,7 +62,7 @@ The notebook is organized as a step-by-step pipeline:
 
 ## Data and Preprocessing
 
-The guided project describes the dataset as containing over 9,000 names collected from superheroes, supervillains, and other fictional characters. The notebook reads the text file as a newline-separated corpus, and example raw entries include:
+The dataset contains over 9,000 names collected from superheroes, supervillains, and other fictional characters. The notebook reads the text file as a newline-separated corpus, and example raw entries include:
 
 - `jumpa`
 - `doctor fate`
